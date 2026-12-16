@@ -35,15 +35,15 @@ GUI is tkinter, conversion and checks are driven by ffmpeg. Ships as a **portabl
 
 ## Quick start
 
-Download `songbo-tool-v1.0.3-win64-green.zip` from [Releases](https://github.com/dytv/songbo-tool/releases/latest), unzip anywhere, double-click `启动送播工具.exe`. That is the whole installation.
+Download `songbo-tool-v1.0.4-win64-green.zip` from [Releases](https://github.com/dytv/songbo-tool/releases/latest), unzip anywhere, double-click `启动送播工具.exe`. That is the whole installation.
 
-**Windows 7 / Server 2008 R2 note**: on these older systems, Explorer's built-in ZIP support mishandles Chinese file names marked UTF-8 and may report "the compressed folder is invalid". The v1.0.3 package uses GBK file-name encoding so a plain double-click works. If the machine has no Compressed Folders feature at all (Server 2008 does not install it by default), unpack with [7-Zip](https://www.7-zip.org/), or simply copy the already-extracted `送播工具_绿色版` folder onto the machine and run it from there. On a non-Chinese-locale machine use `songbo-tool-v1.0.3-win64-green-utf8.zip` instead — same content, file names stored as UTF-8.
+**Windows 7 / Server 2008 R2 note**: on these older systems, Explorer's built-in ZIP support mishandles Chinese file names marked UTF-8 and may report "the compressed folder is invalid". The v1.0.3 package uses GBK file-name encoding so a plain double-click works. If the machine has no Compressed Folders feature at all (Server 2008 does not install it by default), unpack with [7-Zip](https://www.7-zip.org/), or simply copy the already-extracted `送播工具_绿色版` folder onto the machine and run it from there. On a non-Chinese-locale machine use `songbo-tool-v1.0.4-win64-green-utf8.zip` instead — same content, file names stored as UTF-8.
 
 ### Nothing happens when you double-click
 
 The launcher is a small native program that depends only on system DLLs. It writes its startup trace to `启动日志.txt` next to itself, and pops a dialog with the exit code and the log tail if startup fails. Check in this order:
 
-1. **Dialog says the Universal C Runtime (UCRT) is missing** — Windows 7 / Server 2008 R2 need system update KB2999226 (VC++ 2015 redistributable). Install it once, reboot, and the portable package runs as before. Windows 10/11 already ship it.
+1. **Dialog says the Universal C Runtime (UCRT) is missing** — Windows 7 / Server 2008 R2 need system update KB2999226 (VC++ 2015 redistributable). The package already carries it: `系统补丁\KB2999226-Windows6.1-x64.msu` (Microsoft-signed). Double-click it, reboot, and the portable package runs as before. Windows 10/11 already ship it.
 2. **Dialog says python or the main script is missing** — the archive was not fully extracted; extract the whole folder again.
 3. **Still silent** — run `排查用-命令行启动.bat`. It opens a console, prints the Python version, the ffmpeg version and the full traceback, then waits for a key press.
 
