@@ -1,0 +1,39 @@
+{
+  "name": "高清 H.264 High4:2:2 50Mbps 1080/50i MXF",
+  "container": {
+    "format": "mxf",
+    "ext": ".mxf",
+    "timecode": "00:00:00:00",
+    "write_tmcd": true
+  },
+  "video": {
+    "codec": "libx264",
+    "profile": "High 4:2:2",
+    "profile_level": "High422",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25,
+    "scan": "interlaced",
+    "field_order": "tt",
+    "pix_fmt": "yuv422p",
+    "bit_rate": 50000000,
+    "vbr": false,
+    "gop": 25,
+    "bf": 2,
+    "x264_preset": "medium",
+    "colorspace": "bt709",
+    "color_primaries": "bt709",
+    "color_trc": "bt709",
+    "range": "tv",
+    "sar": "1:1",
+    "dar": "16:9"
+  },
+  "audio": {
+    "codec": "pcm_s24le",
+    "sample_rate": 48000,
+    "bits": 24,
+    "channels": 2,
+    "channel_layout": "stereo",
+    "loudness": null
+  }
+}
