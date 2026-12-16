@@ -1,0 +1,19 @@
+# 忽略：绿色包组装产物、缓存、临时文件
+python/
+ffmpeg/
+*.zip
+*.exe
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 本机规范样本（含工作站路径）
+送播规范_天气预报.json
+规范/其他规范/参考-天气预报成片.json
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
