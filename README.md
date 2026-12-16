@@ -33,7 +33,7 @@
 
 ## 快速使用
 
-**绿色版（推荐）**：从 [Releases](../../releases) 下载 `送播工具_绿色版.zip`，解压到任意目录，双击 `启动送播工具.exe`。不需要安装 Python、ffmpeg 或任何运行库，不需要管理员权限。
+**绿色版（推荐）**：从 [Releases](https://github.com/dytv/songbo-tool/releases/latest) 下载 `songbo-tool-v1.0.0-win64-green.zip`，解压到任意目录，双击 `启动送播工具.exe`。不需要安装 Python、ffmpeg 或任何运行库，不需要管理员权限。
 
 **从源码运行**：
 
