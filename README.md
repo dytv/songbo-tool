@@ -35,7 +35,9 @@
 
 ## 快速使用
 
-**绿色版（推荐）**：从 [Releases](https://github.com/dytv/songbo-tool/releases/latest) 下载 `songbo-tool-v1.0.1-win64-green.zip`，解压到任意目录，双击 `启动送播工具.exe`。不需要安装 Python、ffmpeg 或任何运行库，不需要管理员权限。
+**绿色版（推荐）**：从 [Releases](https://github.com/dytv/songbo-tool/releases/latest) 下载 `songbo-tool-v1.0.2-win64-green.zip`，解压到任意目录，双击 `启动送播工具.exe`。不需要安装 Python、ffmpeg 或任何运行库，不需要管理员权限。
+
+**Windows 7 / Server 2008 请注意**：这类老系统的资源管理器对 ZIP 里的中文文件名（UTF-8 标志）支持不好，可能报“压缩文件夹无效”。上面 v1.0.2 的包已经改成 GBK 文件名编码，双击即可正常解压；如果你的系统连“压缩文件夹”功能都没有（Server 2008 默认未安装），装个 [7-Zip](https://www.7-zip.org/) 解压即可，或者直接把解压好的整个 `送播工具_绿色版` 文件夹拷到机器上运行。英文系统或非中文区域设置的机器请改用 `songbo-tool-v1.0.2-win64-green-utf8.zip`（文件名按 UTF-8 存，内容完全相同）。
 
 **从源码运行**：
 
