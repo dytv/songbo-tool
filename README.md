@@ -1,5 +1,7 @@
 # 送播工具（songbo-tool）
 
+**中文 | [English](README.en.md)**
+
 面向电视台播出岗位的**送播格式转换 + 技审**工具：把任何格式的视频文件转成台内送播标准（MXF / MPEG-2 422P@HL / 1080i50 / A1、A2 双单声道 PCM），并按同一套标准对已有文件做技术审查，列出不符合项、给出是否符合播出标准的结论。
 
 图形界面基于 tkinter，转换与检测引擎调用 ffmpeg。提供 Windows 免安装（绿色）发行包，支持 Windows 7 / 10 / 11 64 位。
@@ -33,7 +35,7 @@
 
 ## 快速使用
 
-**绿色版（推荐）**：从 [Releases](https://github.com/dytv/songbo-tool/releases/latest) 下载 `songbo-tool-v1.0.0-win64-green.zip`，解压到任意目录，双击 `启动送播工具.exe`。不需要安装 Python、ffmpeg 或任何运行库，不需要管理员权限。
+**绿色版（推荐）**：从 [Releases](https://github.com/dytv/songbo-tool/releases/latest) 下载 `songbo-tool-v1.0.1-win64-green.zip`，解压到任意目录，双击 `启动送播工具.exe`。不需要安装 Python、ffmpeg 或任何运行库，不需要管理员权限。
 
 **从源码运行**：
 
