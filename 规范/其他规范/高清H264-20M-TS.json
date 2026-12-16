@@ -1,0 +1,42 @@
+{
+  "name": "高清 H.264 20Mbps 1080/50i MPEG-TS",
+  "container": {
+    "format": "mpegts",
+    "ext": ".ts",
+    "timecode": null,
+    "write_tmcd": false
+  },
+  "video": {
+    "codec": "libx264",
+    "profile": "High",
+    "profile_level": "High",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25,
+    "scan": "interlaced",
+    "field_order": "tt",
+    "pix_fmt": "yuv420p",
+    "bit_rate": 20000000,
+    "vbr": true,
+    "max_rate": 20000000,
+    "buf_size": 8000000,
+    "gop": 25,
+    "bf": 2,
+    "x264_preset": "medium",
+    "colorspace": "bt709",
+    "color_primaries": "bt709",
+    "color_trc": "bt709",
+    "range": "tv",
+    "sar": "1:1",
+    "dar": "16:9"
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "bits": null,
+    "channels": 2,
+    "channel_layout": "stereo",
+    "bit_rate": 256000,
+    "loudness": null
+  }
+}
