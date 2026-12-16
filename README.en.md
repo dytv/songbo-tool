@@ -35,7 +35,9 @@ GUI is tkinter, conversion and checks are driven by ffmpeg. Ships as a **portabl
 
 ## Quick start
 
-Download `songbo-tool-v1.0.1-win64-green.zip` from [Releases](https://github.com/dytv/songbo-tool/releases/latest), unzip anywhere, double-click `启动送播工具.exe`. That is the whole installation.
+Download `songbo-tool-v1.0.2-win64-green.zip` from [Releases](https://github.com/dytv/songbo-tool/releases/latest), unzip anywhere, double-click `启动送播工具.exe`. That is the whole installation.
+
+**Windows 7 / Server 2008 note**: on these older systems, Explorer's built-in ZIP support mishandles Chinese file names marked UTF-8 and may report "the compressed folder is invalid". The v1.0.2 package uses GBK file-name encoding so a plain double-click works. If the machine has no Compressed Folders feature at all (Server 2008 does not install it by default), unpack with [7-Zip](https://www.7-zip.org/), or simply copy the already-extracted `送播工具_绿色版` folder onto the machine and run it from there. On a non-Chinese-locale machine use `songbo-tool-v1.0.2-win64-green-utf8.zip` instead — same content, file names stored as UTF-8.
 
 Nothing else is needed — the package already contains:
 
