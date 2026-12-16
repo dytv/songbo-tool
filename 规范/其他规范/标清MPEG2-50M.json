@@ -1,0 +1,39 @@
+{
+  "name": "标清 MPEG-2 422P@ML 50Mbps 720/576 50i MXF",
+  "container": {
+    "format": "mxf",
+    "ext": ".mxf",
+    "timecode": "00:00:00:00",
+    "write_tmcd": true
+  },
+  "video": {
+    "codec": "mpeg2video",
+    "profile": "4:2:2",
+    "profile_level": "422P@ML",
+    "width": 720,
+    "height": 576,
+    "fps": 25,
+    "scan": "interlaced",
+    "field_order": "tt",
+    "pix_fmt": "yuv422p",
+    "bit_rate": 50000000,
+    "vbr": false,
+    "gop": 12,
+    "bf": 2,
+    "intra_dc_precision": 2,
+    "colorspace": "bt470bg",
+    "color_primaries": "bt470bg",
+    "color_trc": "bt709",
+    "range": "tv",
+    "sar": "16:15",
+    "dar": "16:9"
+  },
+  "audio": {
+    "codec": "pcm_s24le",
+    "sample_rate": 48000,
+    "bits": 24,
+    "channels": 2,
+    "channel_layout": "stereo",
+    "loudness": null
+  }
+}
